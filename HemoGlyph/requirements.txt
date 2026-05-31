@@ -1,0 +1,17 @@
+# HemoGlyph - Python Dependencies
+# Install with: pip install -r requirements.txt
+#
+# Note: pysgfplib requires the SecuGen SGFPLIB Linux SDK to be installed separately.
+# See: https://secugen.com/products/sdk/
+#
+# Note: tflite-runtime is the lightweight TFLite package for Raspberry Pi.
+# If using a full TensorFlow environment, replace with: tensorflow
+
+numpy>=1.23.0
+opencv-python>=4.7.0
+tflite-runtime>=2.13.0
+fingerprint-enhancer>=1.0.0
+luma.oled>=3.12.0
+Pillow>=9.0.0
+RPi.GPIO>=0.7.1
+pysgfplib
